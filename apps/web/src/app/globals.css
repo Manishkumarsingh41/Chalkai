@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --surface: #0b0f12;
+  --panel: rgba(12, 16, 20, 0.85);
+  --board: #0b1410;
+  --ink: #e6eef5;
+  --muted: #94a3b8;
+  --accent: #80d4ff;
+  --accent-ink: #0b0f12;
+  --board-grid: radial-gradient(rgba(128, 212, 255, 0.12) 1px, transparent 1px);
+  font-family: "Georgia", "Times New Roman", serif;
+}
+
+html[data-theme='blackboard'] {
+  color-scheme: dark;
+  --surface: #0b0f12;
+  --panel: rgba(12, 16, 20, 0.85);
+  --board: #0b1410;
+  --ink: #e6eef5;
+  --muted: #94a3b8;
+  --accent: #7dd3fc;
+  --accent-ink: #0b0f12;
+  --board-grid: radial-gradient(rgba(125, 211, 252, 0.18) 1px, transparent 1px);
+}
+
+html[data-theme='whiteboard'] {
+  color-scheme: light;
+  --surface: #f6f1e9;
+  --panel: rgba(255, 255, 255, 0.75);
+  --board: #fbfbf9;
+  --ink: #111827;
+  --muted: #6b7280;
+  --accent: #1f2937;
+  --accent-ink: #f9fafb;
+  --board-grid: linear-gradient(transparent 23px, rgba(0, 0, 0, 0.05) 24px),
+    linear-gradient(90deg, transparent 23px, rgba(0, 0, 0, 0.05) 24px);
+}
+
+html[data-theme='notebook'] {
+  color-scheme: light;
+  --surface: #f8f4ec;
+  --panel: rgba(255, 255, 255, 0.82);
+  --board: #fbf7f0;
+  --ink: #1f2937;
+  --muted: #8b7e74;
+  --accent: #d97706;
+  --accent-ink: #fff7ed;
+  --board-grid: repeating-linear-gradient(
+      to bottom,
+      rgba(217, 119, 6, 0.18),
+      rgba(217, 119, 6, 0.18) 1px,
+      transparent 1px,
+      transparent 28px
+    ),
+    repeating-linear-gradient(
+      to right,
+      transparent,
+      transparent 28px,
+      rgba(217, 119, 6, 0.12) 28px,
+      rgba(217, 119, 6, 0.12) 29px
+    );
+}
+
+body {
+  background-image: radial-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+  background-size: 120px 120px;
+}
